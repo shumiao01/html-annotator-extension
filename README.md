@@ -57,4 +57,4 @@
 
 ## 许可证
 
-本项目使用 MIT License，详见 [LICENSE](LICENSE)。发布前请将许可证中的版权署名替换为实际版权所有者。
+本项目使用 MIT License，详见 [LICENSE](LICENSE)。
