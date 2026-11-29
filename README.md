@@ -12,12 +12,23 @@
 
 ## 安装
 
-1. 下载或克隆本仓库到本地。
-2. 在 Chrome 地址栏打开 `chrome://extensions`。
-3. 开启右上角的“开发者模式”。
-4. 点击“加载已解压的扩展程序”，选择包含 `manifest.json` 的项目文件夹。
-5. 如果要标注本地 HTML 文件，在扩展详情页开启“允许访问文件 URL”。
-6. 打开目标 HTML 页面并刷新。
+### 方式一：下载发布包（推荐）
+
+1. 打开 [Releases](https://github.com/shumiao01/html-annotator-extension/releases/latest) 页面，下载最新的 `html-annotator-extension-v*.zip`。
+2. 解压到任意**固定的目录**。解压后该目录内应直接包含 `manifest.json`；请勿删除或移动该目录，否则扩展会失效。
+3. 在 Chrome 地址栏打开 `chrome://extensions`。
+4. 开启右上角的“开发者模式”。
+5. 点击“加载已解压的扩展程序”，选择第 2 步解压出的文件夹。
+6. 如果要标注本地 HTML 文件，在扩展详情页开启“允许访问文件 URL”。
+7. 打开目标 HTML 页面并刷新。
+
+### 方式二：克隆源码（适合开发者）
+
+```bash
+git clone https://github.com/shumiao01/html-annotator-extension.git
+```
+
+然后从方式一的第 3 步开始操作，在第 5 步选择克隆下来的仓库目录。
 
 更新扩展代码后，在 `chrome://extensions` 点击扩展的刷新按钮，再刷新已打开的页面。
 

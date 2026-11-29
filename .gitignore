@@ -6,6 +6,8 @@ desktop.ini
 # Packaged extension files
 *.crx
 *.zip
+dist/
+.staging-pkg/
 
 # Private Chrome extension signing keys
 *.pem
