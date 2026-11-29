@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML 标注助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="brand-icon">✎</span>
+      <span>HTML 标注助手</span>
+    </div>
+    <span id="count" class="count">— 条标注</span>
+  </header>
+
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+  <main id="list" class="list"></main>
+
+  <div class="actions">
+    <button id="copyAgent" class="btn primary" disabled>复制给 Agent</button>
+    <div class="btn-row">
+      <button id="exportJson" class="btn" disabled>导出 JSON</button>
+      <button id="exportHtml" class="btn" disabled>导出带标注 HTML</button>
+    </div>
+    <button id="clear" class="btn danger" disabled>清除本页标注</button>
+  </div>
+
+  <footer class="hint">
+    选中文字后添加修改说明，完成后点击「复制给 Agent」并粘贴。也可下载带标注 HTML 保存标记。
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

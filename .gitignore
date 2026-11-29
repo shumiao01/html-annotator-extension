@@ -1,0 +1,15 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Packaged extension files
+*.crx
+*.zip
+
+# Private Chrome extension signing keys
+*.pem
+
+# Local editor settings
+.vscode/
+.idea/

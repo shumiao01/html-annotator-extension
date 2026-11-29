@@ -1,0 +1,20 @@
+/* 标注高亮样式。仅作用于本扩展创建的 mark 元素 */
+mark.wb-anno-mark {
+  background-color: #fde68a !important;
+  color: inherit !important;
+  border-bottom: 2px solid #f59e0b !important;
+  border-radius: 2px !important;
+  padding: 0 1px !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease !important;
+}
+
+mark.wb-anno-mark:hover,
+mark.wb-anno-mark.wb-anno-active {
+  background-color: #fbbf24 !important;
+}
+
+mark.wb-anno-mark[data-wb-note]:not([data-wb-note=""]) {
+  text-decoration: underline dotted rgba(180, 83, 9, 0.7) !important;
+  text-underline-offset: 3px !important;
+}
